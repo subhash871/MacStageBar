@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+*.o
+*.obj
+*.pdb
+
+# Local runtime config
+MacStageBar.ini
+
+# Python caches & temporary audio
+__pycache__/
+*.pyc
+promo/audio.wav
+promo_opus/audio.wav
+promo_opus/*.tmp
+
+# Large rendered promotional videos (uploaded to GitHub Releases instead of Git history)
+*.mp4
+
+# Stray empty scratch file
+/timeline.py
